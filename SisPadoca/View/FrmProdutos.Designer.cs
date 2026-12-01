@@ -47,6 +47,8 @@
             BtnExcluir = new Button();
             BtnLimpar = new Button();
             BtnFechar = new Button();
+            BtnSalvar = new Button();
+            BtnCancelar = new Button();
             ((System.ComponentModel.ISupportInitialize)PbxImagem).BeginInit();
             SuspendLayout();
             // 
@@ -68,9 +70,9 @@
             // 
             // BtnNovo
             // 
-            BtnNovo.Location = new Point(40, 222);
+            BtnNovo.Location = new Point(39, 214);
             BtnNovo.Name = "BtnNovo";
-            BtnNovo.Size = new Size(91, 51);
+            BtnNovo.Size = new Size(78, 30);
             BtnNovo.TabIndex = 2;
             BtnNovo.Text = "Novo";
             BtnNovo.UseVisualStyleBackColor = true;
@@ -159,45 +161,65 @@
             // 
             // BtnEditar
             // 
-            BtnEditar.Location = new Point(150, 222);
+            BtnEditar.Location = new Point(149, 214);
             BtnEditar.Name = "BtnEditar";
-            BtnEditar.Size = new Size(91, 51);
+            BtnEditar.Size = new Size(78, 30);
             BtnEditar.TabIndex = 12;
             BtnEditar.Text = "Editar";
             BtnEditar.UseVisualStyleBackColor = true;
             // 
             // BtnExcluir
             // 
-            BtnExcluir.Location = new Point(256, 222);
+            BtnExcluir.Location = new Point(255, 214);
             BtnExcluir.Name = "BtnExcluir";
-            BtnExcluir.Size = new Size(91, 51);
+            BtnExcluir.Size = new Size(78, 30);
             BtnExcluir.TabIndex = 13;
             BtnExcluir.Text = "Excluir";
             BtnExcluir.UseVisualStyleBackColor = true;
             // 
             // BtnLimpar
             // 
-            BtnLimpar.Location = new Point(364, 222);
+            BtnLimpar.Location = new Point(363, 214);
             BtnLimpar.Name = "BtnLimpar";
-            BtnLimpar.Size = new Size(91, 51);
+            BtnLimpar.Size = new Size(78, 30);
             BtnLimpar.TabIndex = 14;
             BtnLimpar.Text = "Limpar";
             BtnLimpar.UseVisualStyleBackColor = true;
             // 
             // BtnFechar
             // 
-            BtnFechar.Location = new Point(461, 222);
+            BtnFechar.Location = new Point(460, 214);
             BtnFechar.Name = "BtnFechar";
-            BtnFechar.Size = new Size(91, 51);
+            BtnFechar.Size = new Size(78, 30);
             BtnFechar.TabIndex = 15;
             BtnFechar.Text = "Fechar";
             BtnFechar.UseVisualStyleBackColor = true;
+            // 
+            // BtnSalvar
+            // 
+            BtnSalvar.Location = new Point(90, 250);
+            BtnSalvar.Name = "BtnSalvar";
+            BtnSalvar.Size = new Size(78, 30);
+            BtnSalvar.TabIndex = 16;
+            BtnSalvar.Text = "Salvar";
+            BtnSalvar.UseVisualStyleBackColor = true;
+            // 
+            // BtnCancelar
+            // 
+            BtnCancelar.Location = new Point(411, 250);
+            BtnCancelar.Name = "BtnCancelar";
+            BtnCancelar.Size = new Size(78, 30);
+            BtnCancelar.TabIndex = 17;
+            BtnCancelar.Text = "Cancelar";
+            BtnCancelar.UseVisualStyleBackColor = true;
             // 
             // FrmProdutos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(599, 314);
+            ClientSize = new Size(586, 314);
+            Controls.Add(BtnCancelar);
+            Controls.Add(BtnSalvar);
             Controls.Add(BtnFechar);
             Controls.Add(BtnLimpar);
             Controls.Add(BtnExcluir);
@@ -240,5 +262,7 @@
         private Button BtnExcluir;
         private Button BtnLimpar;
         private Button BtnFechar;
+        private Button BtnSalvar;
+        private Button BtnCancelar;
     }
 }

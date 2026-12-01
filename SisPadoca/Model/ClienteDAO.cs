@@ -33,14 +33,27 @@ namespace SisPadoca.Model
         public int AtualizarCliente(Cliente c)
         {
             const string sql =
-                "UPDATE clientes SET nome=@nome, email=@email, celular=@celular WHERE" +
-                "cpf=@cpf";
+        @"UPDATE clientes SET
+            nome = @nome,
+            sexo = @sexo,
+            data_nasc = @data_nasc,
+            celular = @celular,
+            email = @email,
+            cep = @cep,
+            estado = @estado,
+            cidade = @cidade
+          WHERE cpf = @cpf";
 
-                return _db.Executar(sql,
-                    new MySqlParameter("@nome", c.Nome),
-                    new MySqlParameter("@email", c.Email),
-                    new MySqlParameter("@celular", c.Celular),
-                    new MySqlParameter("@cpf", c.CPF));
+            return _db.Executar(sql,
+                new MySqlParameter("@nome", c.Nome),
+                new MySqlParameter("@sexo", c.Sexo),
+                new MySqlParameter("@data_nasc", c.Data_Nasc),
+                new MySqlParameter("@celular", c.Celular),
+                new MySqlParameter("@email", c.Email),
+                new MySqlParameter("@cep", c.Cep),
+                new MySqlParameter("@estado", c.Estado),
+                new MySqlParameter("@cidade", c.Cidade),
+                new MySqlParameter("@cpf", c.CPF));
         }
 
         public int Excluir(string cpf)

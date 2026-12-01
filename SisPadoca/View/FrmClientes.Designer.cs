@@ -54,6 +54,7 @@
             TxbBusca = new TextBox();
             LblBusca = new Label();
             BtnSalvar = new Button();
+            BtnRelatorio = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvClientes).BeginInit();
             SuspendLayout();
             // 
@@ -265,7 +266,7 @@
             BtnEditar.TabIndex = 10;
             BtnEditar.Text = "Editar";
             BtnEditar.UseVisualStyleBackColor = true;
-            BtnEditar.Click += btnSalvar_Click;
+            BtnEditar.Click += btnEditar_Click;
             // 
             // TxbCidade
             // 
@@ -314,12 +315,24 @@
             BtnSalvar.UseVisualStyleBackColor = true;
             BtnSalvar.Click += btnSalvar_Click;
             // 
+            // BtnRelatorio
+            // 
+            BtnRelatorio.Font = new Font("Tahoma", 12F);
+            BtnRelatorio.Location = new Point(1120, 52);
+            BtnRelatorio.Name = "BtnRelatorio";
+            BtnRelatorio.Size = new Size(99, 60);
+            BtnRelatorio.TabIndex = 85;
+            BtnRelatorio.Text = "Gerar Relatório";
+            BtnRelatorio.UseVisualStyleBackColor = true;
+            BtnRelatorio.Click += BtnRelatorio_Click;
+            // 
             // FrmClientes
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Lavender;
             ClientSize = new Size(1244, 499);
+            Controls.Add(BtnRelatorio);
             Controls.Add(BtnSalvar);
             Controls.Add(LblBusca);
             Controls.Add(TxbBusca);
@@ -384,5 +397,6 @@
         private TextBox TxbBusca;
         private Label LblBusca;
         private Button BtnSalvar;
+        private Button BtnRelatorio;
     }
 }

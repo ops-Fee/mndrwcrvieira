@@ -56,11 +56,11 @@ namespace SisPadoca.Controller
             }
         }
 
-        public string Editar(string cpf)
+        public string Editar(Cliente cliente)
         {
             try
             {
-                _dao.AtualizarCliente(cpf);
+                _dao.AtualizarCliente(cliente);
                 return null;
             }
             catch (Exception ex)
